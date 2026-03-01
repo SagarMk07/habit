@@ -106,7 +106,7 @@ export default function LoginPage() {
                 Google
               </Button>
               <p className="text-center text-sm text-zinc-400">
-                Don't have an account?{' '}
+                Don&apos;t have an account?{' '}
                 <Link href="/auth/signup" className="text-zinc-100 underline-offset-4 hover:underline">
                   Sign up
                 </Link>
