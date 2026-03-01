@@ -2,6 +2,7 @@ import { openai } from '@/lib/openai'
 import { createClient } from '@/utils/supabase/server'
 import { calculateConsistencyScore } from '@/services/analytics'
 import { NextResponse } from 'next/server'
+import { Habit } from '@/types'
 
 export async function POST(request: Request) {
   try {
