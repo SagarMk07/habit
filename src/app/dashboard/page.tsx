@@ -17,6 +17,7 @@ export default function DashboardPage() {
   const { habits, fetchHabits, loading } = useHabitStore()
   const [user, setUser] = useState<any>(null)
   const supabase = createClient()
+  const [isFocusModeOpen, setIsFocusModeOpen] = useState(false)
   const router = useRouter()
 
   useEffect(() => {
@@ -42,6 +43,9 @@ export default function DashboardPage() {
 
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-100 selection:bg-emerald-500/30">
+      <AnimatePresence>
+        {isFocusModeOpen && <FocusMode onClose={() => setIsFocusModeOpen(false)} />}
+      </AnimatePresence>
       {/* Sidebar / Navigation */}
       <aside className="fixed left-0 top-0 hidden h-full w-64 border-r border-zinc-800 bg-zinc-950 p-6 lg:block z-50">
         <div className="flex h-full flex-col justify-between">
