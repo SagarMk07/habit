@@ -126,7 +126,11 @@ export default function DashboardPage() {
               </motion.p>
             </div>
             <div className="flex items-center gap-3">
-              <Button variant="outline" className="border-zinc-800 bg-zinc-900 text-zinc-300 hover:bg-zinc-800 rounded-xl">
+              <Button 
+                onClick={() => setIsFocusModeOpen(true)}
+                variant="outline" 
+                className="border-zinc-800 bg-zinc-900 text-zinc-300 hover:bg-zinc-800 rounded-xl"
+              >
                 <Clock className="h-4 w-4 mr-2" />
                 Focus Mode
               </Button>
