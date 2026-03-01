@@ -18,7 +18,7 @@ export async function POST(request: Request) {
 
     if (error) throw error
 
-    const metrics = calculateConsistencyScore(habits as any)
+    const metrics = calculateConsistencyScore(habits as unknown as Habit[])
 
     const systemPrompt = `
 You are a senior behavioral performance analyst.
@@ -64,8 +64,9 @@ Avoid generic advice. Be specific and analytical.
 
     return NextResponse.json(savedReport)
 
-  } catch (error: any) {
-    console.error('Report Error:', error)
-    return NextResponse.json({ error: error.message }, { status: 500 })
+  } catch (error: unknown) {
+    const err = error as Error
+    console.error('Report Error:', err)
+    return NextResponse.json({ error: err.message }, { status: 500 })
   }
 }
