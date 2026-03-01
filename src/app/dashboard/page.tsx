@@ -12,6 +12,7 @@ import { Flame, Target, Trophy, LogOut, LayoutDashboard, Settings, User, Bot, Cl
 import { Button } from '@/components/ui/button'
 import { useRouter } from 'next/navigation'
 import { ChatAssistant } from '@/components/chat/ChatAssistant'
+import { FocusMode } from '@/components/focus/FocusMode'
 
 export default function DashboardPage() {
   const { habits, fetchHabits, loading } = useHabitStore()
