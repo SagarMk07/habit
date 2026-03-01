@@ -122,7 +122,7 @@ export default function DashboardPage() {
                 transition={{ delay: 0.1 }}
                 className="text-zinc-500"
               >
-                Here's your behavioral analysis for today.
+                Here&apos;s your behavioral analysis for today.
               </motion.p>
             </div>
             <div className="flex items-center gap-3">
